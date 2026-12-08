@@ -1,0 +1,6 @@
+{
+  "name": "Pushkar Stays — Varanasi",
+  "description": "Homestay, sunlit dormitory, and community gathering space in the heart of Badi Piyari, Varanasi, minutes from Kashi Vishwanath Temple and the Ganges Ghats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
